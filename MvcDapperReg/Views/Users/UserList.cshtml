@@ -1,0 +1,43 @@
+﻿@* @model IEnumerable<MvcDapperReg.DTOs.UserDto.UserViewDto> *@
+
+@* @{ *@
+@*     ViewData["Title"] = "All Users"; *@
+@* } *@
+
+@* <h2>All Registered Users</h2> *@
+
+@* @if (TempData["Welcome"] != null) *@
+@* { *@
+@*     <div style="color: green;">@TempData["Welcome"]</div> *@
+@* } *@
+
+@* <table border="1" cellpadding="5" cellspacing="0"> *@
+@*     <thead> *@
+@*         <tr> *@
+@*             <th>#</th> *@
+@*             <th>Name</th> *@
+@*             <th>Email</th> *@
+@*         </tr> *@
+@*     </thead> *@
+@*     <tbody> *@
+@*         @if (Model.Any()) *@
+@*         { *@
+@*             int index = 1; *@
+@*             foreach (var user in Model) *@
+@*             { *@
+@*                 <tr> *@
+@*                     <td>@index</td> *@
+@*                     <td>@user.UserName</td> *@
+@*                     <td>@user.Email</td> *@
+@*                 </tr> *@
+@*                 index++; *@
+@*             } *@
+@*         } *@
+@*         else *@
+@*         { *@
+@*             <tr> *@
+@*                 <td colspan="3">No users found.</td> *@
+@*             </tr> *@
+@*         } *@
+@*     </tbody> *@
+@* </table> *@
